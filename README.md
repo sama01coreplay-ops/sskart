@@ -1,6 +1,10 @@
 # sskart
-sskart its a program for run n64 games and mario 64 + mario kart 64
 
-warning: kart has nothing related or connected to nintendo
+Programa para rodar jogos de **N64**, como Mario 64 e Mario Kart 64.
 
-sskart runs: mario kart 64, mario 64, super smash bros 64 and etc
+Roda: Mario Kart 64, Mario 64, Super Smash Bros 64 e outros.
+
+> Aviso: o projeto Mario Kart não tem relação ou conexão com a Nintendo.
+
+## Status
+Este repositório é a página do projeto; o código/binário ainda não foi publicado aqui.
